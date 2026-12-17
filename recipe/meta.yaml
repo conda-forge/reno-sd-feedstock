@@ -1,6 +1,6 @@
 {% set name = "reno-sd" %}
 {% set python_min = "3.12" %}
-{% set version = "0.16.0" %}
+{% set version = "0.17.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/reno_sd-{{ version }}.tar.gz
-  sha256: 30dff3e600944647c507adee2294183564ca1a0e42a540c16eda7d3dec06ee33
+  sha256: 0f1eb0b5481e36219f7c49c70d38144cfa5e5926194b80efa53be1026ec7b12e
 
 build:
   noarch: python
