@@ -29,7 +29,6 @@ requirements:
     - pymc >=6
     - matplotlib-base
     - selenium
-    - ipyvuetify
     - python-graphviz
 
 test:
